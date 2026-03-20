@@ -1,0 +1,6 @@
+{
+  "package_name": "explore_lite_msgs",
+  "non_idl_tuples": [
+    "/home/chomskyhonk/m-explore-ros2-ws/src/m-explore-ros2-sound-source/explore_lite_msgs:msg/ExploreStatus.msg"
+  ]
+}
