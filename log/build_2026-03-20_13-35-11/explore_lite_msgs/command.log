@@ -1,0 +1,4 @@
+Invoking command in '/home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs -- -j32 -l32
+Invoked command in '/home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs -- -j32 -l32
+Invoking command in '/home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs
+Invoked command in '/home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/chomskyhonk/m-explore-ros2-ws/build/explore_lite_msgs
